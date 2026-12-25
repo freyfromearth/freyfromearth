@@ -12,7 +12,7 @@ Agent Hub is my independent research project. I design the experiments and work 
 
 A team can look more accurate by skipping hard questions. I plan to measure both forecast accuracy and the share of questions each side answers by the deadline.
 
-> Two requests swapped places after a restart because the checkpoint writer sorted JSON keys. The queue is now stored as a list, and a regression test compares resumed runs with uninterrupted ones.
+> [Two requests swapped places after a restart](https://github.com/freyfromearth/agent-hub-research/blob/main/case-study.md) because the checkpoint writer sorted JSON keys. The queue is now stored as a list, and a regression test compares resumed runs with uninterrupted ones.
 
 ## Applied machine learning
 
