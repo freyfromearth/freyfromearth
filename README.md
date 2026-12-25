@@ -22,7 +22,7 @@ For my bachelor’s project, I reanalyzed EEG recordings from an uncanny valley 
 ## Parallel computing
 
 **[GPU partitioning](https://github.com/freyfromearth/gpu-partitioning)** · C++ and CUDA\
-When does a GPU beat a single CPU thread? My [benchmark](https://github.com/freyfromearth/gpu-partitioning/blob/main/src/bench_partition.cu) times memory allocation, data transfers, CPU work and GPU kernels separately.
+When does a GPU beat a single CPU thread? My [benchmark](https://github.com/freyfromearth/gpu-partitioning/blob/main/src/bench_partition.cu) times memory allocation, data transfers, CPU work and the GPU counting and scattering phases separately.
 
 **[Multicore partitioning](https://github.com/freyfromearth/cmp-partitioning)** · C and pthreads\
 I compare [per-thread buffers](https://github.com/freyfromearth/cmp-partitioning/blob/main/src/independent.c) with [shared buffers and atomic counters](https://github.com/freyfromearth/cmp-partitioning/blob/main/src/concurrent.c) to measure how thread count and CPU affinity affect throughput.
