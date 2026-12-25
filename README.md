@@ -4,15 +4,15 @@ I’m interested in **AI research and software engineering**. My projects range 
 
 I earned my BSc in Software Development at the IT University of Copenhagen, where I’m now pursuing an MSc in Computer Science.
 
-## Agent Hub
+## [Equal Terms](https://github.com/freyfromearth/equal-terms)
 
 **Can a team of AI agents make better forecasts than one agent on the same budget?**
 
-Agent Hub is my independent research project. I design the experiments and work with coding agents to build the platform using Python, Django and PostgreSQL. The code is private, and current tests run offline on synthetic data.
+Equal Terms is my independent research project. I design the experiments and work with coding agents to build the platform using Python, Django and PostgreSQL. The full application is private, and current tests run offline on synthetic data.
 
 A team can look more accurate by skipping hard questions. I plan to measure both forecast accuracy and the share of questions each side answers by the deadline.
 
-> [Two requests swapped places after a restart](https://github.com/freyfromearth/agent-hub-research/blob/main/case-study.md) because the checkpoint writer sorted JSON keys. The queue is now stored as a list, and a regression test compares resumed runs with uninterrupted ones.
+> [Two requests swapped places after a restart](https://github.com/freyfromearth/equal-terms/blob/main/case-study.md) because the checkpoint writer sorted JSON keys. The queue is now stored as a list, and a regression test compares resumed runs with uninterrupted ones.
 
 ## Applied machine learning
 
